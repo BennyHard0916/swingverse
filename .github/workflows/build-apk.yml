@@ -15,11 +15,12 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
 
-      - name: Install dependencies and build web app
+      - name: Pack scene and build web app
         run: |
           npm install
+          npm run pack
           npm run build
 
       - name: Setup Java 17
